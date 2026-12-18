@@ -1,0 +1,36 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="oyinnnnn"/>
+        <attribute name="authors" value="8Taq"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-18 03:33:34 "/>
+        <attribute name="created" value="OFRhcTtESUdJVEFMX1VaOzIwMjYtMTItMTY7IjAzOjEyOjAwICI7MjMxMQ=="/>
+        <attribute name="edited" value="OFRhcTtESUdJVEFMX1VaOzIwMjYtMTItMTg7IjAzOjMzOjM0ICI7MjsyNDMy"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="jasirin, san, urinis" type="Integer" array="False" size=""/>
+            <assign variable="urinis" expression="1"/>
+            <assign variable="jasirin" expression="90"/>
+            <output expression="&quot;Sandi tap (1-100):&quot;" newline="True"/>
+            <input variable="san"/>
+            <while expression="san != Jasirin">
+                <if expression="jasirin&lt;san">
+                    <then>
+                        <output expression="&quot;Kishirek san ayt!&quot;" newline="True"/>
+                    </then>
+                    <else>
+                        <output expression="&quot;Ulkenrek san ayt!&quot;" newline="True"/>
+                    </else>
+                </if>
+                <assign variable="urinis" expression="urinis+1"/>
+                <output expression="&quot;Sandi tap(1-100):&quot;" newline="True"/>
+                <input variable="san"/>
+            </while>
+            <output expression="&quot;Taptin!&quot;" newline="True"/>
+            <output expression="&quot;Siz 3 urinista Taptiniz!&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
